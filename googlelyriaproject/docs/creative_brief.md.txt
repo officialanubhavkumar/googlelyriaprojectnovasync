@@ -1,0 +1,13 @@
+⚡ Production Prompts
+🎵 Sonic Prompt (Gemini Lyria)
+"A high-energy, 60-second festival anthem blending Electronic Rock and Synthwave. Opening with a cinematic, heavy sub-bass drop and aggressive, stomping Imagine Dragons-style floor toms. Transitions into an emotional, soaring Coldplay-style chorus with bright, triumphant synth pads and driving electric guitars. Vocals are powerful, anthemic, and clear, featuring a passionate male lead harmonizing with an ethereal, futuristic electronic vocal texture. High production value, mixed for a stadium audience, 125 BPM."
+
+🎨 Visual Prompt (Nano Banana)
+"A professional music festival poster for a futuristic hybrid band named NOVASYNC. Centered on a massive outdoor festival main stage under a dark, starry sky. The color palette is strictly high-contrast: bioluminescent cyan, sharp arterial amber, and obsidian black. Left side: a male human singer with glowing amber circuits on his jacket. Right side: a drummer with robotic cybernetic arms. Center: a towering, 20-foot transparent crystalline obelisk housing a glowing cyan holographic female figure. Ultra-clean typography at the top reads 'NOVASYNC' with the tagline 'Carbon souls. Silicon minds. One frequency.' Professional, minimalist, cinematic lighting, sharp focus."
+
+🏆 Competition Details
+Challenge: The Battle of Bands ft. Ambassadors (June 2026)
+
+Constraints: Built strictly within the specified Google AI tools. Zero external editing software used.
+
+Status: Ready for live pitch submission.
